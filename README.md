@@ -1,2 +1,2 @@
 # TRACKING-WEBCAM
-RANDOM CODE PROJECT THAT I GOT IN MY MIND
+This is a Webcam tracking project that popped up in my mind when I was taking a shit
